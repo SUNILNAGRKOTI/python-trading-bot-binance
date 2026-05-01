@@ -1,4 +1,4 @@
-2026-05-01 19:41:03 | INFO     | trading_bot | Logging initialized. Log file: logs\trading_bot_20260501_194103.log
+ 2026-05-01 19:41:03 | INFO     | trading_bot | Logging initialized. Log file: logs\trading_bot_20260501_194103.log
 2026-05-01 19:41:03 | INFO     | trading_bot.client | Validating API credentials...
 2026-05-01 19:41:03 | INFO     | trading_bot.client | API Request: GET /fapi/v1/time
 2026-05-01 19:41:04 | INFO     | trading_bot.client | API Response: 200
