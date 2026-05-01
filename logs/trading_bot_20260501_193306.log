@@ -1,0 +1,4 @@
+2026-05-01 19:33:06 | INFO     | trading_bot | Logging initialized. Log file: logs\trading_bot_20260501_193306.log
+2026-05-01 19:33:06 | INFO     | trading_bot.simulation | Simulated Binance client initialized
+2026-05-01 19:33:06 | INFO     | trading_bot.simulation | Simulated balance: 10000.0 USDT
+2026-05-01 19:33:06 | INFO     | trading_bot.simulation | Simulated client closed

@@ -1,0 +1,11 @@
+2026-05-01 19:41:03 | INFO     | trading_bot | Logging initialized. Log file: logs\trading_bot_20260501_194103.log
+2026-05-01 19:41:03 | INFO     | trading_bot.client | Validating API credentials...
+2026-05-01 19:41:03 | INFO     | trading_bot.client | API Request: GET /fapi/v1/time
+2026-05-01 19:41:04 | INFO     | trading_bot.client | API Response: 200
+2026-05-01 19:41:04 | INFO     | trading_bot.client | API credentials validated successfully
+2026-05-01 19:41:04 | INFO     | trading_bot.advanced_orders | Placing STOP-LIMIT SELL order: 0.001 BTCUSDT @ 60000.0 (trigger: 61000.0)
+2026-05-01 19:41:04 | INFO     | trading_bot.client | API Request: POST /fapi/v1/order
+2026-05-01 19:41:04 | INFO     | trading_bot.client | API Response: 400
+2026-05-01 19:41:04 | ERROR    | trading_bot.client | API Error: -4120 - Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-05-01 19:41:04 | ERROR    | trading_bot.advanced_orders | Stop-limit order failed: Binance API Error [-4120]: Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-05-01 19:41:04 | ERROR    | trading_bot.cli | API Error: Binance API Error [-4120]: Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.

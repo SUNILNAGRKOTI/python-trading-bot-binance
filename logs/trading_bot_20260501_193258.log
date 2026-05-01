@@ -1,0 +1,11 @@
+2026-05-01 19:32:58 | INFO     | trading_bot | Logging initialized. Log file: logs\trading_bot_20260501_193258.log
+2026-05-01 19:32:58 | INFO     | trading_bot.simulation | Simulated Binance client initialized
+2026-05-01 19:32:58 | INFO     | trading_bot.simulation | Simulated balance: 10000.0 USDT
+2026-05-01 19:32:58 | INFO     | trading_bot.simulation | Simulating BUY MARKET order: 0.001 BTCUSDT 
+2026-05-01 19:32:58 | INFO     | trading_bot.simulation | Updated position: BTCUSDT = 0.001
+2026-05-01 19:32:58 | INFO     | trading_bot.simulation | Simulated order placed: Order ID 1000001, Status: FILLED
+2026-05-01 19:32:58 | INFO     | trading_bot.simulation | Simulating SELL LIMIT order: 0.001 BTCUSDT @ 70000.0
+2026-05-01 19:32:58 | INFO     | trading_bot.simulation | Simulated order placed: Order ID 1000002, Status: NEW
+2026-05-01 19:32:58 | INFO     | trading_bot.simulation | Simulating SELL STOP order: 0.001 BTCUSDT @ 60000.0
+2026-05-01 19:32:58 | INFO     | trading_bot.simulation | Simulated order placed: Order ID 1000003, Status: NEW
+2026-05-01 19:32:58 | INFO     | trading_bot.simulation | Simulated client closed

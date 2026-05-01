@@ -1,0 +1,19 @@
+2026-05-01 19:40:20 | INFO     | trading_bot | Logging initialized. Log file: logs\trading_bot_20260501_194020.log
+2026-05-01 19:40:20 | INFO     | trading_bot.client | Validating API credentials...
+2026-05-01 19:40:20 | INFO     | trading_bot.client | API Request: GET /fapi/v1/time
+2026-05-01 19:40:22 | INFO     | trading_bot.client | API Response: 200
+2026-05-01 19:40:22 | INFO     | trading_bot.client | API credentials validated successfully
+2026-05-01 19:40:22 | INFO     | trading_bot.orders | Order Request: BUY 0.001 BTCUSDT (MARKET)
+2026-05-01 19:40:22 | INFO     | trading_bot.client | Placing BUY MARKET order: 0.001 BTCUSDT
+2026-05-01 19:40:22 | INFO     | trading_bot.client | API Request: POST /fapi/v1/order
+2026-05-01 19:40:22 | INFO     | trading_bot.client | API Response: 200
+2026-05-01 19:40:22 | INFO     | trading_bot.orders | Order placed successfully:
+Order ID: 13096685970
+  Symbol: BTCUSDT
+  Side: BUY
+  Type: MARKET
+  Status: NEW
+  Original Qty: 0.001
+  Executed Qty: 0.0
+
+2026-05-01 19:40:22 | INFO     | trading_bot.client | Client session closed

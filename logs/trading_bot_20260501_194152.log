@@ -1,0 +1,8 @@
+2026-05-01 19:41:52 | INFO     | trading_bot | Logging initialized. Log file: logs\trading_bot_20260501_194152.log
+2026-05-01 19:41:52 | INFO     | trading_bot.client | Validating API credentials...
+2026-05-01 19:41:52 | INFO     | trading_bot.client | API Request: GET /fapi/v1/time
+2026-05-01 19:41:52 | INFO     | trading_bot.client | API Response: 200
+2026-05-01 19:41:52 | INFO     | trading_bot.client | API credentials validated successfully
+2026-05-01 19:41:52 | INFO     | trading_bot.client | API Request: GET /fapi/v1/openOrders
+2026-05-01 19:41:53 | INFO     | trading_bot.client | API Response: 200
+2026-05-01 19:41:53 | INFO     | trading_bot.client | Client session closed

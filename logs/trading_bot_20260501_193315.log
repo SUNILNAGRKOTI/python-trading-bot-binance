@@ -1,0 +1,19 @@
+2026-05-01 19:33:15 | INFO     | trading_bot | Logging initialized. Log file: logs\trading_bot_20260501_193315.log
+2026-05-01 19:33:15 | INFO     | trading_bot.simulation | Simulated Binance client initialized
+2026-05-01 19:33:15 | INFO     | trading_bot.simulation | Simulated balance: 10000.0 USDT
+2026-05-01 19:33:15 | INFO     | trading_bot.orders | Order Request: BUY 0.001 BTCUSDT (MARKET)
+2026-05-01 19:33:15 | INFO     | trading_bot.simulation | Simulating BUY MARKET order: 0.001 BTCUSDT 
+2026-05-01 19:33:15 | INFO     | trading_bot.simulation | Updated position: BTCUSDT = 0.001
+2026-05-01 19:33:15 | INFO     | trading_bot.simulation | Simulated order placed: Order ID 1000001, Status: FILLED
+2026-05-01 19:33:15 | INFO     | trading_bot.orders | Order placed successfully:
+Order ID: 1000001
+  Symbol: BTCUSDT
+  Side: BUY
+  Type: MARKET
+  Status: FILLED
+  Original Qty: 0.001
+  Executed Qty: 0.001
+  Avg Price: 67036.53601869194
+  Time: 2026-05-01 19:33:15
+
+2026-05-01 19:33:15 | INFO     | trading_bot.simulation | Simulated client closed
